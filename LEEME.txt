@@ -30,3 +30,7 @@ MÚSICA AMBIENTAL MP3 PARA HOSTING
 - El archivo se encuentra incluido dentro del ZIP y no necesita servicios externos.
 - Los navegadores móviles requieren tocar el botón ♫ para comenzar a reproducir audio.
 - Es diferente de las tres canciones del reproductor final; al activar una, se pausa la otra.
+
+ACTUALIZACIÓN 29/11/2026 — CORRECCIÓN DE PORTADA EN CELULAR
+Se reorganizó la portada para mantener los textos, escudo y el botón de acceso visibles en pantallas móviles. El bloque principal se adapta a la altura visible y se reduce proporcionalmente cuando es necesario; el marco dorado permanece fijo por encima del contenido. Se mantienen las dos fotos, el MP3 ambiental y las tres canciones al final de la invitación.
+Para publicar, subir el CONTENIDO de esta carpeta junto a index.html a la raíz del hosting; reemplazar también styles.css y cover.js y limpiar la caché del navegador.

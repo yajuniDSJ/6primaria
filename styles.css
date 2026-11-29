@@ -456,3 +456,37 @@ body.invitation-page .music-library{background:radial-gradient(circle at 50% 0%,
 .music-library #graduation-player{display:block;min-height:54px;accent-color:#e5b768}
 .music-library .music-help{font-size:12px!important;color:#c5d0df!important;margin:12px 0 0!important}
 @media(max-width:365px){.music-library .track-row{gap:8px}.music-library .track-play{width:40px;height:40px;flex-basis:40px}.music-library .track-copy strong{font-size:19px}}
+
+/* 2026-11-29 · Portada móvil: ajuste al área visible (corrige botón cortado) */
+html:has(body.cover-page),body.cover-page{height:100%;overflow:hidden!important}
+body.cover-page .site,body.cover-page .cover-luxury{height:100vh!important;height:100dvh!important;min-height:0!important;overflow:hidden!important}
+body.cover-page .cover-luxury{padding:0!important;display:block!important}
+body.cover-page .cover-bg-slider{height:35dvh!important;min-height:0!important;max-height:none!important;inset:0 0 auto!important;}
+body.cover-page .cover-overlay{height:44dvh!important;inset:0 0 auto!important}
+body.cover-page .cover-frame{position:absolute!important;inset:7px!important;z-index:60!important;pointer-events:none!important}
+body.cover-page .cover-content{
+ position:absolute!important;top:19dvh!important;bottom:auto!important;left:24px!important;right:24px!important;
+ width:auto!important;padding:0!important;min-height:0!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;gap:5px!important;
+ transform-origin:top center;z-index:5!important;
+}
+body.cover-page .cover-content .cover-crown{font-size:15px!important;line-height:1!important;letter-spacing:7px!important;margin:0 0 1px!important}
+body.cover-page .cover-content .hero-crest{width:auto!important;height:clamp(96px,16dvh,140px)!important;max-width:45vw!important;margin:0 auto!important;flex:none!important}
+body.cover-page .cover-content .eyebrow{font-size:clamp(10px,1.4dvh,13px)!important;line-height:1.25!important;letter-spacing:.1em!important;margin:0!important}
+body.cover-page .cover-content .cover-title{font-size:clamp(49px,8.5dvh,76px)!important;line-height:.94!important;margin:2px 0 0!important}
+body.cover-page .cover-content .year{font-size:clamp(29px,4.9dvh,43px)!important;line-height:1!important;margin:0 0 0 .2em!important}
+body.cover-page .cover-content .ornament{display:flex!important;margin:1px 0!important;font-size:13px!important;line-height:1!important}
+body.cover-page .cover-content .ornament:before,body.cover-page .cover-content .ornament:after{width:38px!important}
+body.cover-page .cover-content .promo{font-size:clamp(19px,2.9dvh,26px)!important;line-height:1.04!important;margin:3px 0 0!important;max-width:100%!important}
+body.cover-page .cover-content h2{display:block!important;font-size:clamp(14px,2dvh,18px)!important;line-height:1.16!important;margin:5px 0 0!important}
+body.cover-page .cover-content .cover-quote{display:block!important;font-size:clamp(15px,2.15dvh,19px)!important;line-height:1.12!important;margin:3px 0 0!important;max-width:340px}
+body.cover-page .cover-content .btn.wide{position:relative!important;min-height:44px!important;max-width:380px!important;padding:9px 12px!important;margin:7px 0 0!important;font-size:14px!important;flex:none!important}
+body.cover-page .cover-content .mini-date{font-size:clamp(10px,1.35dvh,12px)!important;line-height:1.2!important;margin:3px 0 0!important;letter-spacing:.04em!important}
+body.cover-page .cover-audio{z-index:70!important}
+@media(max-height:590px){
+ body.cover-page .cover-content{top:15dvh!important;gap:2px!important}
+ body.cover-page .cover-content .hero-crest{height:85px!important}
+ body.cover-page .cover-content .cover-title{font-size:47px!important}
+ body.cover-page .cover-content .cover-quote{font-size:14px!important}
+ body.cover-page .cover-content .promo{font-size:19px!important}
+}
