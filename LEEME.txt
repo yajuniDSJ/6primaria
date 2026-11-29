@@ -34,3 +34,7 @@ MÚSICA AMBIENTAL MP3 PARA HOSTING
 ACTUALIZACIÓN 29/11/2026 — CORRECCIÓN DE PORTADA EN CELULAR
 Se reorganizó la portada para mantener los textos, escudo y el botón de acceso visibles en pantallas móviles. El bloque principal se adapta a la altura visible y se reduce proporcionalmente cuando es necesario; el marco dorado permanece fijo por encima del contenido. Se mantienen las dos fotos, el MP3 ambiental y las tres canciones al final de la invitación.
 Para publicar, subir el CONTENIDO de esta carpeta junto a index.html a la raíz del hosting; reemplazar también styles.css y cover.js y limpiar la caché del navegador.
+
+Actualización: escudo final ampliado, botón de pantalla completa en portada e invitación.
+Para evitar contenido antiguo: nuevas versiones de recursos, URL única al navegar y recarga de página al volver desde historial BFCache.
+En GitHub Pages no es posible imponer cabeceras HTTP no-store desde archivos estáticos; el navegador puede mantener caché interna.

@@ -490,3 +490,36 @@ body.cover-page .cover-audio{z-index:70!important}
  body.cover-page .cover-content .cover-quote{font-size:14px!important}
  body.cover-page .cover-content .promo{font-size:19px!important}
 }
+
+/* Escudo final más grande y correctamente centrado */
+body.invitation-page .site > footer.footer > img.crest{
+ width:auto!important;
+ height:clamp(194px, 42vw, 262px)!important;
+ max-width:min(72%,280px)!important;
+ max-height:none!important;
+ margin:0 auto 10px!important;
+ display:block!important;
+ object-fit:contain!important;
+ filter:drop-shadow(0 9px 24px rgba(228,175,63,.32))!important;
+}
+/* Botón de pantalla completa flotante en todas las páginas */
+.fullscreen-control,
+body.invitation-page .floating-fullscreen{
+ position:fixed!important;
+ top:calc(env(safe-area-inset-top) + 20px)!important;
+ z-index:90!important;
+ display:grid!important;place-items:center!important;
+ width:45px!important;height:45px!important;border-radius:50%!important;
+ border:1px solid rgba(255,217,136,.8)!important;
+ background:rgba(6,24,55,.88)!important;color:#ffe09b!important;
+ font-size:24px!important;font-weight:500!important;cursor:pointer;
+ box-shadow:0 5px 22px rgba(0,0,0,.28);
+ backdrop-filter:blur(10px);
+}
+body.cover-page .fullscreen-control{left:max(20px,calc((100vw - 540px)/2 + 20px))!important}
+body.invitation-page .floating-fullscreen{right:max(72px,calc((100vw - 540px)/2 + 72px))!important}
+.fullscreen-control:focus-visible,body.invitation-page .floating-fullscreen:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (max-width:360px){
+ body.invitation-page .site > footer.footer > img.crest{height:190px!important;max-width:68%!important}
+ body.invitation-page .floating-fullscreen{right:70px!important}
+}
